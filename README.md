@@ -10,20 +10,20 @@
 
 ---
 
-## 🚀 Sobre mí
-- 💼 **DevOps Developer** en la [Red Argentina de Municipios frente al Cambio Climático](https://ramcc.net) — especializado en automatización, CI/CD, infraestructura y optimización del ciclo de vida del software.  
-- 🚀 **Fundador de [Artisans Thinking](http://artisansthinking.com)** — estudio de desarrollo y diseño enfocado en soluciones tecnológicas funcionales, creativas e innovadoras.  
-- 📱 **Mobile Developer (Flutter)** — desarrollo y despliegue de aplicaciones para **Android e iOS**.  
-- 🎓 **Docente** en la E.E.S. Orientada N° 225 *"General José de San Martín"* — formando estudiantes en programación y herramientas digitales.  
+## Sobre mí
+-  **DevOps Developer** en la [Red Argentina de Municipios frente al Cambio Climático](https://ramcc.net) — especializado en automatización, CI/CD, infraestructura y optimización del ciclo de vida del software.  
+-  **Fundador de [Artisans Thinking](http://artisansthinking.com)** — estudio de desarrollo y diseño enfocado en soluciones tecnológicas funcionales, creativas e innovadoras.  
+-  **Mobile Developer (Flutter)** — desarrollo y despliegue de aplicaciones para **Android e iOS**.  
+-  **Docente** en la E.E.S. Orientada N° 225 *"General José de San Martín"* — formando estudiantes en programación y herramientas digitales.  
 
-### 📚 Formación académica y profesional
-- 🎓 **Técnico Superior en Desarrollo de Software**  
-- 🎨 Diplomatura en **Diseño UX/UI** – UTN  
-- ⚙️ Diplomatura en **DevOps** – MundoE *(en curso, avalada por la Universidad Nacional de Córdoba)*  
+###  Formación académica y profesional
+-  **Técnico Superior en Desarrollo de Software**  
+-  Diplomatura en **Diseño UX/UI** – UTN  
+-  Diplomatura en **DevOps** – MundoE *(en curso, avalada por la Universidad Nacional de Córdoba)*  
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 <p align="center">
   <!-- Lenguajes -->
   <img alt="PHP" src="https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white" />
@@ -58,7 +58,7 @@
 
 ---
 
-## 📱 Apps Mobile (Flutter)
+##  Apps Mobile (Flutter)
 Aplicaciones desarrolladas y desplegadas para **Android** e **iOS**:
 
 - 🔹 Apps para gestión municipal y reportes territoriales.  
@@ -68,7 +68,7 @@ Aplicaciones desarrolladas y desplegadas para **Android** e **iOS**:
 
 ---
 
-## 🌟 Proyectos Destacados
+##  Proyectos Destacados
 | Proyecto | Descripción | Enlace |
 |----------|-------------|--------|
 | **CenArb** | Plataforma integral de gestión del arbolado urbano, con app Flutter + panel web. | [Visitar](http://cenarb.net/) |
@@ -79,7 +79,7 @@ Aplicaciones desarrolladas y desplegadas para **Android** e **iOS**:
 
 ---
 
-## 📊 Métricas
+##  Métricas
 <div align="center">
 
   <!-- Stats principales -->
@@ -125,7 +125,7 @@ Aplicaciones desarrolladas y desplegadas para **Android** e **iOS**:
 
 ---
 
-## 📬 Contacto
+##  Contacto
 <div align="center">
 
   <!-- Botón Email -->
