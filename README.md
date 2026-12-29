@@ -80,12 +80,18 @@ Coordino equipos y desarrollo productos web y móviles. Trabajo con Laravel, Vue
 ## Actividad en GitHub
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=CristobalHenriquez&amp;theme=radical&amp;hide_border=true" alt="Racha de contribuciones públicas de Cristóbal en GitHub" />
+  <a href="https://github.com/CristobalHenriquez?tab=overview">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=CristobalHenriquez&amp;theme=github_dark&amp;title_color=00D1A0&amp;chart_color=00D1A0&amp;icon_color=00D1A0&amp;animation=draw" />
+      <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=CristobalHenriquez&amp;theme=github&amp;title_color=008566&amp;chart_color=008566&amp;icon_color=008566&amp;animation=draw" />
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=CristobalHenriquez&amp;theme=github&amp;title_color=008566&amp;chart_color=008566&amp;icon_color=008566&amp;animation=draw" alt="Resumen de contribuciones y actividad pública de Cristóbal en GitHub durante el último año" width="700" />
+    </picture>
+  </a>
 </p>
 
-[![Gráfico de actividad pública de Cristóbal en GitHub](https://github-readme-activity-graph.vercel.app/graph?username=CristobalHenriquez&theme=react-dark&hide_border=true&area=true)](https://github.com/CristobalHenriquez?tab=overview)
-
-[Ver mi actividad en GitHub](https://github.com/CristobalHenriquez?tab=overview).
+<p align="center">
+  <a href="https://github.com/CristobalHenriquez?tab=overview"><img src="https://img.shields.io/badge/Ver%20calendario%20y%20actividad-24292F?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ver el calendario y la actividad completa en GitHub" /></a>
+</p>
 
 ## Más sobre mí
 
