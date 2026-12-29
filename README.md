@@ -38,6 +38,12 @@ Coordino equipos y desarrollo productos web y móviles. Trabajo con Laravel, Vue
 - **[Maude Mobility](https://www.maudemobility.com/es):** plataforma de movilidad internacional que conecta formación, talento y oportunidades laborales.
 - **[Isla Gestión 360](https://islagestion360.com/):** experiencia web para presentar servicios de gestión energética y facilitar el contacto con sus clientes.
 
+## Actividad en GitHub
+
+[![Gráfico de actividad pública de Cristóbal en GitHub](https://github-readme-activity-graph.vercel.app/graph?username=CristobalHenriquez&theme=react-dark&hide_border=true&area=true)](https://github.com/CristobalHenriquez?tab=overview)
+
+[Ver mi actividad en GitHub](https://github.com/CristobalHenriquez?tab=overview).
+
 ## Más sobre mí
 
 - **[Artisans Thinking](https://artisansthinking.com/):** soy fundador de un estudio que desarrolla productos web, aplicaciones móviles y soluciones cloud.
