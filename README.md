@@ -67,15 +67,15 @@ Coordino equipos y desarrollo productos web y móviles. Trabajo con Laravel, Vue
 
 ### En la RAMCC
 
-- 🗺️ **[Territorios](https://territorios.ramcc.net/):** plataforma que presenta el potencial productivo de municipios argentinos y conecta oportunidades con empresas, inversores y profesionales.
-- ♻️ **[Economía Circular Colaborativa (ECC)](https://ecc.ramcc.net/):** espacio para compartir recursos, necesidades, experiencias y soluciones de economía circular entre municipios y empresas.
-- 🌳 **[CenArb](https://cenarb.net/):** plataforma web y móvil para relevar y gestionar el arbolado urbano, con herramientas para municipios y equipos de campo.
+- **[Territorios](https://territorios.ramcc.net/):** plataforma que presenta el potencial productivo de municipios argentinos y conecta oportunidades con empresas, inversores y profesionales.
+- **[Economía Circular Colaborativa (ECC)](https://ecc.ramcc.net/):** espacio para compartir recursos, necesidades, experiencias y soluciones de economía circular entre municipios y empresas.
+- **[CenArb](https://cenarb.net/):** plataforma web y móvil para relevar y gestionar el arbolado urbano, con herramientas para municipios y equipos de campo.
 
 ### En Artisans Thinking
 
-- 🛒 **[la-tienda.online](https://la-tienda.online/):** plataforma de comercio electrónico para crear tiendas, gestionar catálogos, cobrar y administrar pedidos.
-- 🌍 **[Maude Mobility](https://www.maudemobility.com/es):** plataforma de movilidad internacional que conecta formación, talento y oportunidades laborales.
-- ⚡ **[Isla Gestión 360](https://islagestion360.com/):** experiencia web para presentar servicios de gestión energética y facilitar el contacto con sus clientes.
+- **[la-tienda.online](https://la-tienda.online/):** plataforma de comercio electrónico para crear tiendas, gestionar catálogos, cobrar y administrar pedidos.
+- **[Maude Mobility](https://www.maudemobility.com/es):** plataforma de movilidad internacional que conecta formación, talento y oportunidades laborales.
+- **[Isla Gestión 360](https://islagestion360.com/):** experiencia web para presentar servicios de gestión energética y facilitar el contacto con sus clientes.
 
 ## Actividad en GitHub
 
