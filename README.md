@@ -123,61 +123,28 @@ Coordino equipos y desarrollo productos web y móviles. Trabajo con Laravel, Vue
 
 ## Actividad en GitHub
 
-<p>
-  <a href="https://github.com/CristobalHenriquez?tab=overview">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/github-activity-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="assets/github-activity-light.svg" />
-      <img src="assets/github-activity-light.svg" alt="Cuadrícula anual de contribuciones públicas y privadas anónimas de Cristóbal en GitHub" width="100%" />
-    </picture>
-  </a>
-</p>
+<table>
+  <tr>
+    <td width="82%" valign="top">
+      <a href="https://github.com/CristobalHenriquez?tab=overview&amp;from=2026-12-01&amp;to=2026-12-30">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/github-activity-2026-dark.svg" />
+          <img src="assets/github-activity-2026-light.svg" alt="Cuadrícula de contribuciones públicas y privadas anónimas de Cristóbal en 2026; abrir el calendario interactivo" width="100%" />
+        </picture>
+      </a>
+    </td>
+    <td width="18%" valign="top">
+      <strong>Años</strong><br />
+      <a href="https://github.com/CristobalHenriquez?tab=overview&amp;from=2026-12-01&amp;to=2026-12-30"><strong>2026</strong></a><br />
+      <a href="https://github.com/CristobalHenriquez?tab=overview&amp;from=2025-12-01&amp;to=2025-12-31">2025</a><br />
+      <a href="https://github.com/CristobalHenriquez?tab=overview&amp;from=2024-12-01&amp;to=2024-12-31">2024</a><br />
+      <a href="https://github.com/CristobalHenriquez?tab=overview&amp;from=2023-12-01&amp;to=2023-12-31">2023</a><br />
+      <a href="https://github.com/CristobalHenriquez?tab=overview&amp;from=2022-12-01&amp;to=2022-12-31">2022</a>
+    </td>
+  </tr>
+</table>
 
-<p>
-  <a href="https://github.com/CristobalHenriquez?tab=overview"><img src="https://img.shields.io/badge/Ver%20calendario%20y%20actividad-24292F?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ver el calendario y la actividad completa en GitHub" /></a>
-</p>
-
-<p>Explorá la actividad por año:</p>
-
-<details>
-  <summary>2026</summary>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/github-activity-2026-dark.svg" />
-    <img src="assets/github-activity-2026-light.svg" alt="Contribuciones de 2026" width="100%" />
-  </picture>
-</details>
-
-<details>
-  <summary>2025</summary>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/github-activity-2025-dark.svg" />
-    <img src="assets/github-activity-2025-light.svg" alt="Contribuciones de 2025" width="100%" />
-  </picture>
-</details>
-
-<details>
-  <summary>2024</summary>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/github-activity-2024-dark.svg" />
-    <img src="assets/github-activity-2024-light.svg" alt="Contribuciones de 2024" width="100%" />
-  </picture>
-</details>
-
-<details>
-  <summary>2023</summary>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/github-activity-2023-dark.svg" />
-    <img src="assets/github-activity-2023-light.svg" alt="Contribuciones de 2023" width="100%" />
-  </picture>
-</details>
-
-<details>
-  <summary>2022</summary>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/github-activity-2022-dark.svg" />
-    <img src="assets/github-activity-2022-light.svg" alt="Contribuciones de 2022" width="100%" />
-  </picture>
-</details>
+Seleccioná un año para ver su calendario interactivo en GitHub.
 
 ## Más sobre mí
 
