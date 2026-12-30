@@ -1,5 +1,10 @@
 <p align="center">
-  <img src="assets/Banner.png" alt="Artisans Thinking, estudio fundado por Cristóbal Henriquez" width="100%" />
+  <a href="https://artisansthinking.com/">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/Banner.png" />
+      <img src="assets/artisans-hero.gif" alt="Artisans Thinking: tintas de colores en movimiento y logotipo sobre fondo oscuro" width="100%" />
+    </picture>
+  </a>
 </p>
 
 <h1 align="center">Cristóbal Henriquez Bohmwald</h1>
@@ -35,32 +40,41 @@ Coordino equipos y desarrollo productos web y móviles. Trabajo con Laravel, Vue
 ### Web y backend
 
 <p>
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&amp;logo=php&amp;logoColor=white" alt="PHP" />
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&amp;logo=laravel&amp;logoColor=white" alt="Laravel" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&amp;logo=javascript&amp;logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&amp;logo=vuedotjs&amp;logoColor=white" alt="Vue.js" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&amp;logo=php&amp;logoColor=white" alt="PHP" />
+  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&amp;logo=laravel&amp;logoColor=white" alt="Laravel" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&amp;logo=javascript&amp;logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&amp;logo=vuedotjs&amp;logoColor=white" alt="Vue.js" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python" />
 </p>
 
 ### Aplicaciones móviles
 
 <p>
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&amp;logo=dart&amp;logoColor=white" alt="Dart" />
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&amp;logo=flutter&amp;logoColor=white" alt="Flutter" />
-  <img src="https://img.shields.io/badge/Google%20Play-414141?style=for-the-badge&amp;logo=googleplay&amp;logoColor=white" alt="Google Play" />
-  <img src="https://img.shields.io/badge/App%20Store-0D96F6?style=for-the-badge&amp;logo=appstore&amp;logoColor=white" alt="App Store" />
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&amp;logo=dart&amp;logoColor=white" alt="Dart" />
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&amp;logo=flutter&amp;logoColor=white" alt="Flutter" />
+  <img src="https://img.shields.io/badge/Google%20Play-414141?style=flat-square&amp;logo=googleplay&amp;logoColor=white" alt="Google Play" />
+  <img src="https://img.shields.io/badge/App%20Store-0D96F6?style=flat-square&amp;logo=appstore&amp;logoColor=white" alt="App Store" />
 </p>
 
 ### DevOps, cloud y datos
 
 <p>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&amp;logo=docker&amp;logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&amp;logo=githubactions&amp;logoColor=white" alt="GitHub Actions" />
-  <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&amp;logo=microsoftazure&amp;logoColor=white" alt="Azure" />
-  <img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&amp;logo=googlecloud&amp;logoColor=white" alt="Google Cloud" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&amp;logo=mysql&amp;logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&amp;logo=figma&amp;logoColor=white" alt="Figma" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&amp;logo=docker&amp;logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&amp;logo=githubactions&amp;logoColor=white" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/Azure-0078D4?style=flat-square&amp;logo=microsoftazure&amp;logoColor=white" alt="Azure" />
+  <img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&amp;logo=googlecloud&amp;logoColor=white" alt="Google Cloud" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&amp;logo=mysql&amp;logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL" />
+</p>
+
+### Diseño y colaboración
+
+<p>
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&amp;logo=figma&amp;logoColor=white" alt="Figma" />
+  <img src="assets/illustrator-badge.svg" alt="Adobe Illustrator" />
+  <img src="assets/capcut-badge.svg" alt="CapCut" />
+  <img src="https://img.shields.io/badge/Notion-000000?style=flat-square&amp;logo=notion&amp;logoColor=white" alt="Notion" />
+  <img src="https://img.shields.io/badge/Trello-0052CC?style=flat-square&amp;logo=trello&amp;logoColor=white" alt="Trello" />
 </p>
 
 ## Proyectos seleccionados
@@ -82,9 +96,9 @@ Coordino equipos y desarrollo productos web y móviles. Trabajo con Laravel, Vue
 <p align="center">
   <a href="https://github.com/CristobalHenriquez?tab=overview">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=CristobalHenriquez&amp;theme=github_dark&amp;title_color=00D1A0&amp;chart_color=00D1A0&amp;icon_color=00D1A0&amp;animation=draw" />
-      <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=CristobalHenriquez&amp;theme=github&amp;title_color=008566&amp;chart_color=008566&amp;icon_color=008566&amp;animation=draw" />
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=CristobalHenriquez&amp;theme=github&amp;title_color=008566&amp;chart_color=008566&amp;icon_color=008566&amp;animation=draw" alt="Resumen de contribuciones y actividad pública de Cristóbal en GitHub durante el último año" width="700" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://gh-heat.anishroy.com/api/CristobalHenriquez/svg?darkMode=true&amp;colors=161b22,0b4f3c,008566,00b88a,00d1a0" />
+      <source media="(prefers-color-scheme: light)" srcset="https://gh-heat.anishroy.com/api/CristobalHenriquez/svg?darkMode=false&amp;colors=ebedf0,b6e9d9,78d4b8,34b990,008566" />
+      <img src="https://gh-heat.anishroy.com/api/CristobalHenriquez/svg?darkMode=false&amp;colors=ebedf0,b6e9d9,78d4b8,34b990,008566" alt="Cuadrícula anual de contribuciones visibles de Cristóbal en GitHub" width="100%" />
     </picture>
   </a>
 </p>
@@ -100,15 +114,12 @@ Coordino equipos y desarrollo productos web y móviles. Trabajo con Laravel, Vue
 
 Soy Técnico Superior en Desarrollo de Software y cursé una diplomatura en Diseño UX/UI en la UTN.
 
+En abril de 2027 comienzo la [Licenciatura en Ciencia de Datos e Inteligencia Artificial](https://www.umaza.edu.ar/landings/Ciencias-de-Datos-e-Inteligencia-Artificial) en la Universidad Juan Agustín Maza.
+
 ## Contacto
 
 [Email](mailto:Cristobalhb@live.com) · [LinkedIn](https://www.linkedin.com/in/cristobalhenriquezbohmwald/) · [Artisans Thinking](https://artisansthinking.com/)
 
 <p align="center">
-  <a href="https://artisansthinking.com/">
-    <picture>
-      <source media="(prefers-reduced-motion: reduce)" srcset="assets/Banner.png" />
-      <img src="assets/artisans-footer.gif" alt="Tintas de colores en movimiento junto al logotipo de Artisans Thinking" width="100%" />
-    </picture>
-  </a>
+  <a href="https://artisansthinking.com/"><img src="assets/Banner.png" alt="Artisans Thinking, estudio fundado por Cristóbal Henriquez" width="100%" /></a>
 </p>
