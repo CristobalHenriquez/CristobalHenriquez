@@ -45,8 +45,7 @@ def render(calendar, theme, selected_year=None):
         f'<rect width="{width}" height="235" rx="12" fill="{background}"/>',
         text(20, 36, f"{total:,}".replace(",", "."), 22, foreground, 700),
         text(101, 35, f"contribuciones {period}", 15, foreground, 500),
-        f'<rect x="{width - 81}" y="16" width="60" height="30" rx="7" fill="#234f9d"/>',
-        text(width - 51, 36, year, 14, "#ffffff", 600, "middle"),
+        text(width - 25, 35, year, 14, muted, 600, "end"),
         f'<rect x="20" y="53" width="{width - 40}" height="167" rx="8" fill="none" stroke="{border}"/>',
     ]
 
