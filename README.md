@@ -92,9 +92,9 @@ Coordino equipos y desarrollo productos web y móviles. Trabajo con Laravel, Vue
 <p>
   <a href="https://github.com/CristobalHenriquez?tab=overview">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://gh-heat.anishroy.com/api/CristobalHenriquez/svg?darkMode=true&amp;colors=161b22,0b4f3c,008566,00b88a,00d1a0" />
-      <source media="(prefers-color-scheme: light)" srcset="https://gh-heat.anishroy.com/api/CristobalHenriquez/svg?darkMode=false&amp;colors=ebedf0,b6e9d9,78d4b8,34b990,008566" />
-      <img src="https://gh-heat.anishroy.com/api/CristobalHenriquez/svg?darkMode=false&amp;colors=ebedf0,b6e9d9,78d4b8,34b990,008566" alt="Cuadrícula anual de contribuciones visibles de Cristóbal en GitHub" width="100%" />
+      <source media="(prefers-color-scheme: dark)" srcset="assets/github-activity-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/github-activity-light.svg" />
+      <img src="assets/github-activity-light.svg" alt="Cuadrícula anual de contribuciones públicas y privadas anónimas de Cristóbal en GitHub" width="100%" />
     </picture>
   </a>
 </p>
