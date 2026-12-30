@@ -12,7 +12,14 @@
 
 **Líder de Proyectos Tecnológicos y Coordinador del Área de Desarrollo** en la [Red Argentina de Municipios frente al Cambio Climático (RAMCC)](https://ramcc.net).
 
-Laravel · Vue · Flutter · DevOps · Publicación en Google Play y App Store
+<p>
+  <img src="https://skillicons.dev/icons?i=laravel&amp;theme=dark" alt="Laravel" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=vue&amp;theme=dark" alt="Vue.js" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=flutter&amp;theme=dark" alt="Flutter" width="48" height="48" />
+  <img src="assets/devops-icon.svg" alt="DevOps y automatización" width="48" height="48" />
+  <img src="https://cdn.simpleicons.org/googleplay/34A853" alt="Google Play" width="48" height="48" />
+  <img src="https://cdn.simpleicons.org/appstore/0D96F6" alt="App Store" width="48" height="48" />
+</p>
 
 Coordino equipos y desarrollo productos web y móviles. Trabajo con Laravel, Vue y Flutter, automatizo entregas con prácticas DevOps y publico aplicaciones en las tiendas de Android e iOS.
 
@@ -130,6 +137,48 @@ Coordino equipos y desarrollo productos web y móviles. Trabajo con Laravel, Vue
   <a href="https://github.com/CristobalHenriquez?tab=overview"><img src="https://img.shields.io/badge/Ver%20calendario%20y%20actividad-24292F?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ver el calendario y la actividad completa en GitHub" /></a>
 </p>
 
+<p>Explorá la actividad por año:</p>
+
+<details>
+  <summary>2026</summary>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/github-activity-2026-dark.svg" />
+    <img src="assets/github-activity-2026-light.svg" alt="Contribuciones de 2026" width="100%" />
+  </picture>
+</details>
+
+<details>
+  <summary>2025</summary>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/github-activity-2025-dark.svg" />
+    <img src="assets/github-activity-2025-light.svg" alt="Contribuciones de 2025" width="100%" />
+  </picture>
+</details>
+
+<details>
+  <summary>2024</summary>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/github-activity-2024-dark.svg" />
+    <img src="assets/github-activity-2024-light.svg" alt="Contribuciones de 2024" width="100%" />
+  </picture>
+</details>
+
+<details>
+  <summary>2023</summary>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/github-activity-2023-dark.svg" />
+    <img src="assets/github-activity-2023-light.svg" alt="Contribuciones de 2023" width="100%" />
+  </picture>
+</details>
+
+<details>
+  <summary>2022</summary>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/github-activity-2022-dark.svg" />
+    <img src="assets/github-activity-2022-light.svg" alt="Contribuciones de 2022" width="100%" />
+  </picture>
+</details>
+
 ## Más sobre mí
 
 - **[Artisans Thinking](https://artisansthinking.com/):** soy fundador de un estudio que desarrolla productos web, aplicaciones móviles y soluciones cloud.
@@ -141,7 +190,11 @@ Actualmente curso la [Licenciatura en Ciencia de Datos e Inteligencia Artificial
 
 ## Contacto
 
-[Email](mailto:Cristobalhb@live.com) · [LinkedIn](https://www.linkedin.com/in/cristobalhenriquezbohmwald/) · [Artisans Thinking](https://artisansthinking.com/)
+<p>
+  <a href="mailto:Cristobalhb@live.com"><img src="https://img.shields.io/badge/Email-0078D4?style=for-the-badge&amp;logo=microsoftoutlook&amp;logoColor=white" alt="Escribirme por email" /></a>
+  <a href="https://www.linkedin.com/in/cristobalhenriquezbohmwald/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="Ver mi LinkedIn" /></a>
+  <a href="https://artisansthinking.com/"><img src="https://img.shields.io/badge/Artisans%20Thinking-242424?style=for-the-badge&amp;logo=code&amp;logoColor=white" alt="Visitar Artisans Thinking" /></a>
+</p>
 
 <p>
   <a href="https://artisansthinking.com/"><img src="assets/Banner.png" alt="Artisans Thinking, estudio fundado por Cristóbal Henriquez" width="100%" /></a>

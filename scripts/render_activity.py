@@ -23,7 +23,7 @@ def text(x, y, value, size, color, weight=400, anchor="start"):
     )
 
 
-def render(calendar, theme):
+def render(calendar, theme, selected_year=None):
     background, border, foreground, muted, colors = PALETTES[theme]
     weeks = calendar["weeks"]
     days = [day for week in weeks for day in week["contributionDays"]]
@@ -36,14 +36,15 @@ def render(calendar, theme):
     width = 872
     grid_x, grid_y, step, cell = 69, 96, 14, 10
     right = grid_x + (len(weeks) - 1) * step + cell
-    year = days[-1]["date"][:4]
+    year = selected_year or days[-1]["date"][:4]
+    period = f"en {year}" if selected_year else "en los últimos 12 meses"
     parts = [
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="235" viewBox="0 0 {width} 235" role="img" aria-labelledby="title desc">',
-        f'<title id="title">{total:,} contribuciones en los últimos 12 meses</title>'.replace(",", "."),
+        f'<title id="title">{total:,} contribuciones {period}</title>'.replace(",", "."),
         '<desc id="desc">Calendario de aportes públicos y privados anónimos de Cristóbal Henriquez. Cada cuadro representa un día.</desc>',
         f'<rect width="{width}" height="235" rx="12" fill="{background}"/>',
         text(20, 36, f"{total:,}".replace(",", "."), 22, foreground, 700),
-        text(101, 35, "contribuciones en los últimos 12 meses", 15, foreground, 500),
+        text(101, 35, f"contribuciones {period}", 15, foreground, 500),
         f'<rect x="{width - 81}" y="16" width="60" height="30" rx="7" fill="#234f9d"/>',
         text(width - 51, 36, year, 14, "#ffffff", 600, "middle"),
         f'<rect x="20" y="53" width="{width - 40}" height="167" rx="8" fill="none" stroke="{border}"/>',
@@ -92,12 +93,14 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("input", type=Path, help="JSON returned by GitHub GraphQL")
     parser.add_argument("--output-dir", type=Path, default=Path("assets"))
+    parser.add_argument("--year", help="Calendar year for an expandable archive card")
     args = parser.parse_args()
     data = json.loads(args.input.read_text())
     calendar = data["data"]["user"]["contributionsCollection"]["contributionCalendar"]
     args.output_dir.mkdir(parents=True, exist_ok=True)
     for theme in PALETTES:
-        (args.output_dir / f"github-activity-{theme}.svg").write_text(render(calendar, theme))
+        suffix = f"{args.year}-{theme}" if args.year else theme
+        (args.output_dir / f"github-activity-{suffix}.svg").write_text(render(calendar, theme, args.year))
     print(f'Rendered {calendar["totalContributions"]} contributions')
 
 
