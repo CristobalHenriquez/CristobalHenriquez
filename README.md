@@ -75,17 +75,44 @@ Coordino equipos y desarrollo productos web y móviles. Trabajo con Laravel, Vue
 
 ## Proyectos seleccionados
 
-### En la RAMCC
-
-- **[Territorios](https://territorios.ramcc.net/):** plataforma que presenta el potencial productivo de municipios argentinos y conecta oportunidades con empresas, inversores y profesionales.
-- **[Economía Circular Colaborativa (ECC)](https://ecc.ramcc.net/):** espacio para compartir recursos, necesidades, experiencias y soluciones de economía circular entre municipios y empresas.
-- **[CenArb](https://cenarb.net/):** plataforma web y móvil para relevar y gestionar el arbolado urbano, con herramientas para municipios y equipos de campo.
-
-### En Artisans Thinking
-
-- **[la-tienda.online](https://la-tienda.online/):** plataforma de comercio electrónico para crear tiendas, gestionar catálogos, cobrar y administrar pedidos.
-- **[Maude Mobility](https://www.maudemobility.com/es):** plataforma de movilidad internacional que conecta formación, talento y oportunidades laborales.
-- **[Isla Gestión 360](https://islagestion360.com/):** experiencia web para presentar servicios de gestión energética y facilitar el contacto con sus clientes.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://img.shields.io/badge/RAMCC-086F62?style=flat-square" alt="Proyecto en la RAMCC" /><br />
+      <strong><a href="https://territorios.ramcc.net/">Territorios</a></strong>
+      <p>Potencial productivo de municipios argentinos y conexión de oportunidades con empresas, inversores y profesionales.</p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://img.shields.io/badge/ARTISANS%20THINKING-6B3A86?style=flat-square" alt="Proyecto en Artisans Thinking" /><br />
+      <strong><a href="https://la-tienda.online/">la-tienda.online</a></strong>
+      <p>Comercio electrónico para crear tiendas, gestionar catálogos, cobrar y administrar pedidos.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://img.shields.io/badge/RAMCC-086F62?style=flat-square" alt="Proyecto en la RAMCC" /><br />
+      <strong><a href="https://ecc.ramcc.net/">Economía Circular Colaborativa</a></strong>
+      <p>Espacio para compartir recursos, necesidades, experiencias y soluciones circulares entre municipios y empresas.</p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://img.shields.io/badge/ARTISANS%20THINKING-6B3A86?style=flat-square" alt="Proyecto en Artisans Thinking" /><br />
+      <strong><a href="https://www.maudemobility.com/es">Maude Mobility</a></strong>
+      <p>Movilidad internacional que conecta formación, talento y oportunidades laborales.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://img.shields.io/badge/RAMCC-086F62?style=flat-square" alt="Proyecto en la RAMCC" /><br />
+      <strong><a href="https://cenarb.net/">CenArb</a></strong>
+      <p>Plataforma web y móvil para relevar y gestionar el arbolado urbano con equipos municipales de campo.</p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://img.shields.io/badge/ARTISANS%20THINKING-6B3A86?style=flat-square" alt="Proyecto en Artisans Thinking" /><br />
+      <strong><a href="https://islagestion360.com/">Isla Gestión 360</a></strong>
+      <p>Experiencia web para presentar servicios de gestión energética y facilitar el contacto con clientes.</p>
+    </td>
+  </tr>
+</table>
 
 ## Actividad en GitHub
 
