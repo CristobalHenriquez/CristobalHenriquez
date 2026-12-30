@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" role="img" aria-labelledby="title">
+  <title id="title">DevOps y automatización</title>
+  <rect width="48" height="48" rx="10" fill="#242938"/>
+  <path d="M7 24c4-8 11-8 17 0s13 8 17 0M7 24c4 8 11 8 17 0s13-8 17 0" fill="none" stroke="#42b8ef" stroke-width="3.4" stroke-linecap="round"/>
+  <circle cx="7" cy="24" r="2" fill="#83dbff"/>
+  <circle cx="41" cy="24" r="2" fill="#83dbff"/>
+</svg>
