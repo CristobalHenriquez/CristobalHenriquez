@@ -103,3 +103,12 @@ Soy Técnico Superior en Desarrollo de Software y cursé una diplomatura en Dise
 ## Contacto
 
 [Email](mailto:Cristobalhb@live.com) · [LinkedIn](https://www.linkedin.com/in/cristobalhenriquezbohmwald/) · [Artisans Thinking](https://artisansthinking.com/)
+
+<p align="center">
+  <a href="https://artisansthinking.com/">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/Banner.png" />
+      <img src="assets/artisans-footer.gif" alt="Tintas de colores en movimiento junto al logotipo de Artisans Thinking" width="100%" />
+    </picture>
+  </a>
+</p>
