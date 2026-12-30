@@ -1,26 +1,22 @@
-<p align="center">
+<p>
   <a href="https://artisansthinking.com/">
     <picture>
       <source media="(prefers-reduced-motion: reduce)" srcset="assets/Banner.png" />
-      <img src="assets/artisans-hero.gif" alt="Artisans Thinking: tintas de colores en movimiento y logotipo sobre fondo oscuro" width="100%" />
+      <source type="image/webp" srcset="assets/artisans-hero.webp" />
+      <img src="assets/Banner.png" alt="Artisans Thinking: tintas de colores y logotipo sobre fondo oscuro" width="100%" />
     </picture>
   </a>
 </p>
 
-<h1 align="center">Cristóbal Henriquez Bohmwald</h1>
+# Cristóbal Henriquez Bohmwald
 
-<p align="center">
-  <strong>Líder de Proyectos Tecnológicos y Coordinador del Área de Desarrollo</strong><br />
-  <a href="https://ramcc.net">Red Argentina de Municipios frente al Cambio Climático (RAMCC)</a>
-</p>
+**Líder de Proyectos Tecnológicos y Coordinador del Área de Desarrollo** en la [Red Argentina de Municipios frente al Cambio Climático (RAMCC)](https://ramcc.net).
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;pause=1100&amp;color=00D1A0&amp;center=true&amp;vCenter=true&amp;width=700&amp;lines=Laravel+%7C+Vue+%7C+Flutter;DevOps+%2B+Liderazgo+Tecnologico;Apps+en+Google+Play+y+App+Store" alt="Laravel, Vue, Flutter, DevOps y publicación de aplicaciones móviles" />
-</p>
+Laravel · Vue · Flutter · DevOps · Publicación en Google Play y App Store
 
 Coordino equipos y desarrollo productos web y móviles. Trabajo con Laravel, Vue y Flutter, automatizo entregas con prácticas DevOps y publico aplicaciones en las tiendas de Android e iOS.
 
-<p align="center">
+<p>
   <a href="mailto:Cristobalhb@live.com"><img src="https://img.shields.io/badge/Email-0078D4?style=for-the-badge&amp;logo=microsoftoutlook&amp;logoColor=white" alt="Escribirme por email" /></a>
   <a href="https://www.linkedin.com/in/cristobalhenriquezbohmwald/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="Ver mi LinkedIn" /></a>
   <a href="https://artisansthinking.com/"><img src="https://img.shields.io/badge/Artisans%20Thinking-242424?style=for-the-badge&amp;logo=code&amp;logoColor=white" alt="Visitar Artisans Thinking" /></a>
@@ -93,7 +89,7 @@ Coordino equipos y desarrollo productos web y móviles. Trabajo con Laravel, Vue
 
 ## Actividad en GitHub
 
-<p align="center">
+<p>
   <a href="https://github.com/CristobalHenriquez?tab=overview">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://gh-heat.anishroy.com/api/CristobalHenriquez/svg?darkMode=true&amp;colors=161b22,0b4f3c,008566,00b88a,00d1a0" />
@@ -103,7 +99,7 @@ Coordino equipos y desarrollo productos web y móviles. Trabajo con Laravel, Vue
   </a>
 </p>
 
-<p align="center">
+<p>
   <a href="https://github.com/CristobalHenriquez?tab=overview"><img src="https://img.shields.io/badge/Ver%20calendario%20y%20actividad-24292F?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ver el calendario y la actividad completa en GitHub" /></a>
 </p>
 
@@ -114,12 +110,12 @@ Coordino equipos y desarrollo productos web y móviles. Trabajo con Laravel, Vue
 
 Soy Técnico Superior en Desarrollo de Software y cursé una diplomatura en Diseño UX/UI en la UTN.
 
-En abril de 2027 comienzo la [Licenciatura en Ciencia de Datos e Inteligencia Artificial](https://www.umaza.edu.ar/landings/Ciencias-de-Datos-e-Inteligencia-Artificial) en la Universidad Juan Agustín Maza.
+Actualmente curso la [Licenciatura en Ciencia de Datos e Inteligencia Artificial](https://www.umaza.edu.ar/landings/Ciencias-de-Datos-e-Inteligencia-Artificial) en la Universidad Juan Agustín Maza. Estimo completar el trayecto en un año y medio gracias al reconocimiento de mi formación como Técnico Superior.
 
 ## Contacto
 
 [Email](mailto:Cristobalhb@live.com) · [LinkedIn](https://www.linkedin.com/in/cristobalhenriquezbohmwald/) · [Artisans Thinking](https://artisansthinking.com/)
 
-<p align="center">
+<p>
   <a href="https://artisansthinking.com/"><img src="assets/Banner.png" alt="Artisans Thinking, estudio fundado por Cristóbal Henriquez" width="100%" /></a>
 </p>
