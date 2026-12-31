@@ -16,7 +16,7 @@
   <a href="https://ramcc.net/">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/ramcc-logo-dark.png" />
-      <img src="assets/ramcc-logo-light.png" alt="Logo de la Red Argentina de Municipios frente al Cambio Climático" width="320" />
+      <img src="assets/ramcc-logo-light.png" alt="Logo de la Red Argentina de Municipios frente al Cambio Climático" width="280" />
     </picture>
   </a>
 </p>
