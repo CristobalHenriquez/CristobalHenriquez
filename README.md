@@ -121,31 +121,6 @@ Coordino equipos y desarrollo productos web y móviles. Trabajo con Laravel, Vue
   </tr>
 </table>
 
-## Actividad en GitHub
-
-<table>
-  <tr>
-    <td width="82%" valign="top">
-      <a href="https://github.com/CristobalHenriquez?tab=overview&amp;from=2026-12-01&amp;to=2026-12-30">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/github-activity-2026-dark.svg" />
-          <img src="assets/github-activity-2026-light.svg" alt="Cuadrícula de contribuciones públicas y privadas anónimas de Cristóbal en 2026; abrir el calendario interactivo" width="100%" />
-        </picture>
-      </a>
-    </td>
-    <td width="18%" valign="top">
-      <strong>Años</strong><br />
-      <a href="https://github.com/CristobalHenriquez?tab=overview&amp;from=2026-12-01&amp;to=2026-12-30"><strong>2026</strong></a><br />
-      <a href="https://github.com/CristobalHenriquez?tab=overview&amp;from=2025-12-01&amp;to=2025-12-31">2025</a><br />
-      <a href="https://github.com/CristobalHenriquez?tab=overview&amp;from=2024-12-01&amp;to=2024-12-31">2024</a><br />
-      <a href="https://github.com/CristobalHenriquez?tab=overview&amp;from=2023-12-01&amp;to=2023-12-31">2023</a><br />
-      <a href="https://github.com/CristobalHenriquez?tab=overview&amp;from=2022-12-01&amp;to=2022-12-31">2022</a>
-    </td>
-  </tr>
-</table>
-
-Seleccioná un año para ver su calendario interactivo en GitHub.
-
 ## Más sobre mí
 
 - **[Artisans Thinking](https://artisansthinking.com/):** soy fundador de un estudio que desarrolla productos web, aplicaciones móviles y soluciones cloud.
