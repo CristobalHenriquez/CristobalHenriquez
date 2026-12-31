@@ -12,13 +12,13 @@
 
 **Líder de Proyectos Tecnológicos y Coordinador del Área de Desarrollo** en la [Red Argentina de Municipios frente al Cambio Climático (RAMCC)](https://ramcc.net).
 
-<p>
+<p align="right">
   <a href="https://ramcc.net/">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/ramcc-logo-dark.png" />
-      <img src="assets/ramcc-logo-light.png" alt="Logo de la Red Argentina de Municipios frente al Cambio Climático" width="220" />
+      <img src="assets/ramcc-logo-light.png" alt="Logo de la Red Argentina de Municipios frente al Cambio Climático" width="220" align="left" />
     </picture>
-  </a>&nbsp;&nbsp;
+  </a>
   <img src="https://skillicons.dev/icons?i=laravel&amp;theme=dark" alt="Laravel" width="48" height="48" />
   <img src="https://skillicons.dev/icons?i=vue&amp;theme=dark" alt="Vue.js" width="48" height="48" />
   <img src="https://skillicons.dev/icons?i=flutter&amp;theme=dark" alt="Flutter" width="48" height="48" />
