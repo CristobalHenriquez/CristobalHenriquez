@@ -16,12 +16,9 @@
   <a href="https://ramcc.net/">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/ramcc-logo-dark.png" />
-      <img src="assets/ramcc-logo-light.png" alt="Logo de la Red Argentina de Municipios frente al Cambio Climático" width="280" />
+      <img src="assets/ramcc-logo-light.png" alt="Logo de la Red Argentina de Municipios frente al Cambio Climático" width="220" />
     </picture>
-  </a>
-</p>
-
-<p>
+  </a>&nbsp;&nbsp;
   <img src="https://skillicons.dev/icons?i=laravel&amp;theme=dark" alt="Laravel" width="48" height="48" />
   <img src="https://skillicons.dev/icons?i=vue&amp;theme=dark" alt="Vue.js" width="48" height="48" />
   <img src="https://skillicons.dev/icons?i=flutter&amp;theme=dark" alt="Flutter" width="48" height="48" />
