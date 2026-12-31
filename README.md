@@ -39,8 +39,8 @@ Coordino equipos y desarrollo productos web y móviles. Trabajo con Laravel, Vue
 
 ## En qué trabajo
 
-- **Desarrollo web:** APIs, paneles y plataformas con PHP, Laravel, JavaScript y Vue.js.
-- **Aplicaciones móviles:** desarrollo con Dart y Flutter para Android e iOS, desde la implementación hasta la publicación y actualización en Google Play y App Store.
+- **Desarrollo web:** APIs, paneles y plataformas con PHP/Laravel y Python/Django; interfaces con JavaScript/TypeScript, Vue, React y Tailwind CSS.
+- **Aplicaciones móviles:** desarrollo con Dart y Flutter para Android e iOS, con integraciones puntuales en Swift; publicación y actualización en Google Play y App Store.
 - **DevOps y cloud:** integración y despliegue continuo, contenedores e infraestructura con GitHub Actions, Docker, Azure y Google Cloud.
 - **Coordinación técnica:** planificación de proyectos y acompañamiento del equipo de desarrollo para entregar soluciones a organizaciones y municipios.
 
@@ -51,9 +51,13 @@ Coordino equipos y desarrollo productos web y móviles. Trabajo con Laravel, Vue
 <p>
   <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&amp;logo=php&amp;logoColor=white" alt="PHP" />
   <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&amp;logo=laravel&amp;logoColor=white" alt="Laravel" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&amp;logo=javascript&amp;logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&amp;logo=vuedotjs&amp;logoColor=white" alt="Vue.js" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&amp;logo=django&amp;logoColor=white" alt="Django" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&amp;logo=javascript&amp;logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&amp;logo=typescript&amp;logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&amp;logo=vuedotjs&amp;logoColor=white" alt="Vue.js" />
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&amp;logo=react&amp;logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&amp;logo=tailwindcss&amp;logoColor=white" alt="Tailwind CSS" />
 </p>
 
 ### Aplicaciones móviles
@@ -61,6 +65,7 @@ Coordino equipos y desarrollo productos web y móviles. Trabajo con Laravel, Vue
 <p>
   <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&amp;logo=dart&amp;logoColor=white" alt="Dart" />
   <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&amp;logo=flutter&amp;logoColor=white" alt="Flutter" />
+  <img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&amp;logo=swift&amp;logoColor=white" alt="Swift" />
   <img src="https://img.shields.io/badge/Google%20Play-414141?style=flat-square&amp;logo=googleplay&amp;logoColor=white" alt="Google Play" />
   <img src="https://img.shields.io/badge/App%20Store-0D96F6?style=flat-square&amp;logo=appstore&amp;logoColor=white" alt="App Store" />
 </p>
